@@ -19,7 +19,7 @@ void ReverseWord(string& sentence){
         if (ch != ' '){
             word +=ch;
         }else{ // space occurs
-            result = (result=="") ? word : word+ ' '+result ;
+            result = (result=="") ? word : word +' '+ result ;
             word ="";
         }// ch occurs
     }//for

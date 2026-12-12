@@ -85,3 +85,43 @@ int main()
 No Print, output is nothing.
 why ? => object allocated on heap, to clean up heap memory you requied delete ptr, which called destrutor.
 */
+
+
+void Vector () {
+    vector<int>col = {1,2,3,4};
+    for (int i=0 ; i< col.size(); i++){
+        col.push_back(i*100);
+    }
+    col[0]= 200;
+  
+    cout<< "printing vector size :"<<col.size()<<"\n";
+    
+    for (int i=0 ; i< col.size(); i++){
+        cout<<" "<<col[i];
+    }
+}
+============Q3.
+void Vector () {
+    vector<int>col = {1,2,3,4};
+    for (int i=0 ; i< col.size(); i++){
+        col.push_back(i*100);
+    }
+    col[0]= 200;
+  
+    cout<< "printing vector size :"<<col.size()<<"\n";
+    
+    for (int i=0 ; i< col.size(); i++){
+        cout<<" "<<col[i];
+    }
+}
+
+int main() {
+Vector() ;
+return 0;
+}
+/*
+No output beacuase it goes infinite loop.
+in for you added condition col.size(), which increase when push_back. size goes increasing.
+*/
+
+
